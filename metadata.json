@@ -1,0 +1,6 @@
+{
+  "name": "자기소개 페이지",
+  "description": "개인 프로필, 기술 스택, 프로젝트 및 타임라인을 소개하는 우아하고 현대적인 자기소개 포트폴리오 페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
